@@ -1,0 +1,16 @@
+{
+    com: join,
+    args: { roomId, createNew, userData: { username } }
+}
+идет вместе с id conn
+
+{
+    com: sendChatMessage,
+    args: { roomId, userData: { username }, text }
+}
+
+{
+    com: leave,
+    args: { }
+}
+clientId
